@@ -1,0 +1,18 @@
+.git
+.github
+docs
+scripts
+*.png
+*.ipynb
+*.zip
+.env
+.env.*
+!.env.example
+# the model and datasets are mounted, never baked in
+model
+data
+old
+old2
+test.py
+README.md
+requirements.txt

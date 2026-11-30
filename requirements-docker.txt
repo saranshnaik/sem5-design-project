@@ -1,0 +1,9 @@
+# Runtime dependencies for the Docker image (PyTorch CPU is installed separately in the Dockerfile).
+# The repository's requirements.txt lists the standard-library modules `re` and `datetime`,
+# which must not be pip-installed, so the image uses this file instead.
+flask
+gunicorn
+transformers
+sentencepiece
+sentence-transformers
+google-generativeai
