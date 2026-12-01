@@ -1,3 +1,4 @@
+import os
 import re
 from transformers import (
     T5Tokenizer,
@@ -13,7 +14,7 @@ from sentence_transformers import SentenceTransformer, util
 
 MODEL_PATH = "../../model/final_sanitizer_model"
 
-genai.configure(api_key="[YOUR_API_KEY]")
+genai.configure(api_key=os.environ.get("GEMINI_API_KEY", "[YOUR_API_KEY]"))
 llm_model = genai.GenerativeModel("gemini-2.5-flash")
 
 similarity_model = SentenceTransformer("all-MiniLM-L6-v2")
