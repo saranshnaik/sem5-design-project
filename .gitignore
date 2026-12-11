@@ -1,5 +1,45 @@
-old/
-old2/
-model/t5_sanitizer_model/
-DesignProject.zip
-*.zip
+# Allowlist: ignore everything, then re-include only what is in the repo.
+/*
+!/- visual selection.png
+!/.dockerignore
+!/.env.example
+!/.gitattributes
+!/.github/
+/.github/*
+!/.github/workflows/
+!/.gitignore
+!/app/
+/app/*
+!/app/backend/
+!/app/frontend/
+/app/frontend/*
+!/app/frontend/static/
+/app/frontend/static/*
+!/app/frontend/static/css/
+!/app/frontend/static/favicon.ico
+!/app/frontend/static/js/
+!/app/frontend/templates/
+!/data/
+!/Dockerfile
+!/Graph-res1.png
+!/Graph-res2.png
+!/logo.png
+!/model/
+/model/*
+!/model/final_sanitizer_model/
+!/model/newt5.ipynb
+!/p3.png
+!/README.md
+!/requirements-docker.txt
+!/requirements.txt
+!/res1 (2).png
+!/res1.png
+!/res2 (2).png
+!/res2.png
+!/scripts/
+!/test.py
+
+# Generated inside the allowed folders
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
